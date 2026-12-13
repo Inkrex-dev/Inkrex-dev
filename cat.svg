@@ -1,9 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="140" height="78" viewBox="0 0 140 78">
+<svg xmlns="http://www.w3.org/2000/svg" width="141" height="78" viewBox="0 0 141 78">
+  <!-- every character is placed on its own grid cell so the shape holds in any font -->
   <style>
-    text { font: 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #624f6d; white-space: pre; }
+    text { font: 18px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #624f6d; text-anchor: middle; }
     @media (prefers-color-scheme: dark) { text { fill: #b9a6c6; } }
   </style>
-  <text x="10" y="22" xml:space="preserve"> /\_____/\</text>
-  <text x="10" y="46" xml:space="preserve">(  ◉   ◉  )</text>
-  <text x="10" y="70" xml:space="preserve"> \  vVv  /</text>
+  <text x="26.5" y="22">/</text>
+  <text x="37.5" y="22">\</text>
+  <text x="48.5" y="22">_</text>
+  <text x="59.5" y="22">_</text>
+  <text x="70.5" y="22">_</text>
+  <text x="81.5" y="22">_</text>
+  <text x="92.5" y="22">_</text>
+  <text x="103.5" y="22">/</text>
+  <text x="114.5" y="22">\</text>
+  <text x="15.5" y="46">(</text>
+  <text x="48.5" y="46">◉</text>
+  <text x="92.5" y="46">◉</text>
+  <text x="125.5" y="46">)</text>
+  <text x="26.5" y="70">\</text>
+  <text x="59.5" y="70">v</text>
+  <text x="70.5" y="70">V</text>
+  <text x="81.5" y="70">v</text>
+  <text x="114.5" y="70">/</text>
 </svg>
