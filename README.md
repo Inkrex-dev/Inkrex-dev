@@ -13,6 +13,9 @@
 <a href="https://bsky.app/profile/inkrex-dev.bsky.social"><img src="https://img.shields.io/badge/bluesky-624f6d?style=flat-square&logo=bluesky&logoColor=white" alt="Bluesky"></a>
 <a href="https://www.reddit.com/user/Inkrex-dev"><img src="https://img.shields.io/badge/reddit-624f6d?style=flat-square&logo=reddit&logoColor=white" alt="Reddit"></a>
 
+<sub>spare change? :p</sub><br>
+<a href="https://ko-fi.com/inkrex"><img src="https://img.shields.io/badge/kofi-624f6d?style=flat-square&logo=ko-fi&logoColor=white" alt="Bluesky"></a>
+
 <br>
 
 <sub>this readme updates itself every time you scroll back up. it doesn't. but imagine if it did tho.</sub>
